@@ -19,4 +19,4 @@ Software & Blockchain Developer focused on building secure, scalable systems acr
 
 #### Connect
 - [LinkedIn](https://www.linkedin.com/in/ayush-bagate/)
-- Email: your.email@example.com
+- Email: ayushbagate644@gmail.com
